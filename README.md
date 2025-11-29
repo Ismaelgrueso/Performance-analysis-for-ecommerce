@@ -1,4 +1,4 @@
-# Shipping Delays Analysis (Olist)
+# Shipping Delays Analysis for e-commerce
 
 Análisis de los retrasos en envíos y su impacto en la satisfacción del cliente usando el dataset público de **Olist** (marketplace de e‑commerce en Brasil). El cuaderno conecta métricas logísticas (puntualidad de entrega) con las valoraciones que dejan los clientes.
 
